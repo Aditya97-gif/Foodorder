@@ -1,0 +1,9 @@
+Order Time: 2025-10-18 12:21:21
+Customer: Happy
+Phone: 9302113423
+Address: INDIA
+Items:
+  1 x Burger @ $5.99 = $5.99
+  1 x Pizza @ $8.50 = $8.50
+Total: $14.49
+----------------------------------------
